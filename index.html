@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог животных Саратовской области</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Животные Саратовской области</h1>
+    <p>Информационный каталог фауны региона</p>
+  </header>
+
+  <nav>
+    <a href="#about">О проекте</a>
+    <a href="#catalog">Каталог</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+
+  <div class="container">
+
+    <section class="about" id="about">
+      <h2>О проекте</h2>
+      <p>
+        Данный сайт создан в рамках индивидуального проекта студентом группы ИСП-916 
+        <strong>Бучиным Кириллом Викторовичем</strong>. 
+        Ресурс представляет собой систематизированный каталог животных Саратовской области, 
+        включающий млекопитающих, птиц, рыб и редкие виды, занесенные в Красную книгу.
+      </p>
+    </section>
+
+    <div class="controls">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Поиск животного...">
+      </div>
+      <div class="filter-box">
+        <select id="categoryFilter">
+          <option value="all">Все категории</option>
+          <option value="mammal">Млекопитающие</option>
+          <option value="bird">Птицы</option>
+          <option value="fish">Рыбы</option>
+          <option value="reptile">Пресмыкающиеся</option>
+        </select>
+      </div>
+    </div>
+
+    <section class="cards" id="catalog">
+    </section>
+
+  </div>
+
+  <footer id="contacts">
+    <p>Индивидуальный проект — Каталог животных Саратовской области</p>
+    <p>Выполнил: Бучин К.В., группа ИСП-916</p>
+    <p>Саратов, 2026</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
